@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  mongo1:
+    image: mongo:6.0
+    container_name: mongo_node1
+    ports:
+      - "27017:27017"
+    volumes:
+      - ./data/node1:/data/db
+  mongo2:
+    image: mongo:6.0
+    container_name: mongo_node2
+    ports:
+      - "27018:27017"
+    volumes:
+      - ./data/node2:/data/db
